@@ -4,7 +4,7 @@
 
 *ACM SIGGRAPH 2016 Posters (SIGGRAPH '16)*, July 24–28, 2016, Anaheim, CA, USA. ACM, pp. 79:1–1.
 
-DOI: [10.1145/2945078.2945157](https://doi.org/10.1145/2945078.2945157) · ResearchGate: [publication](https://www.researchgate.net/publication/305082223)
+[![Version of record: 10.1145/2945078.2945157](https://img.shields.io/badge/Version_of_record-10.1145%2F2945078.2945157-007ec6)](https://doi.org/10.1145/2945078.2945157) [![Author's version: 10.5281/zenodo.24902511](https://img.shields.io/badge/Author%27s_version-10.5281%2Fzenodo.24902511-007ec6)](https://doi.org/10.5281/zenodo.24902511) [![ResearchGate](https://img.shields.io/badge/ResearchGate-publication-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/publication/305082223)
 
 > In a rendering environment of comparatively sparse interaction, e.g., digital production tools, image synthesis and its quality do not have to be constrained to single frames.
 > This work analyzes strategies for highly economically rendering of state-of-the-art rendering effects using progressive multi-frame sampling in real-time.
